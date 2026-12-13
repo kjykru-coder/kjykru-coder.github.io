@@ -136,6 +136,22 @@
   }
   .notice b { color: var(--text); }
 
+  /* ---- shortcut card for the free calculator ---- */
+  .link-tool {
+    display: flex; align-items: center; gap: 12px;
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 12px; padding: 13px 14px;
+    color: var(--text); text-decoration: none;
+  }
+  .link-tool:active { transform: translateY(1px); }
+  .link-tool .ico2 { font-size: 22px; line-height: 1; flex: 0 0 auto; }
+  .link-tool .txt { flex: 1 1 auto; min-width: 0; }
+  .link-tool b[data-lang-block].on,
+  .link-tool span.d[data-lang-block].on { display: block !important; }
+  .link-tool b[data-lang-block] { font-size: 14px; font-weight: 800; }
+  .link-tool span.d[data-lang-block] { font-size: 12px; color: var(--text-muted); }
+  .link-tool .go { flex: 0 0 auto; color: var(--primary); font-weight: 800; font-size: 18px; }
+
   footer {
     margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border);
     font-size: 12px; color: var(--text-muted); text-align: center; line-height: 1.8;
@@ -205,6 +221,22 @@
   </section>
 
   <section class="card">
+    <h2><span>🧾</span><span data-lang-block="ko" class="on">새로 만든 무료 계산기</span><span data-lang-block="en">New free calculators</span><span data-lang-block="vi">Máy tính miễn phí mới</span></h2>
+    <a class="link-tool" href="https://kjykru-coder.github.io/salary-calc/">
+      <span class="ico2">💰</span>
+      <span class="txt">
+        <b data-lang-block="ko" class="on">2026 연봉 실수령액·퇴직금 계산기</b>
+        <b data-lang-block="en">2026 Salary &amp; Severance Calculator</b>
+        <b data-lang-block="vi">Máy tính lương thực nhận &amp; trợ cấp thôi việc 2026</b>
+        <span class="d on" data-lang-block="ko">연봉·월급 실수령액, 예상 퇴직금을 바로 계산</span>
+        <span class="d" data-lang-block="en">Take-home pay and expected severance pay, instantly</span>
+        <span class="d" data-lang-block="vi">Tính lương thực nhận và trợ cấp thôi việc ngay</span>
+      </span>
+      <span class="go">→</span>
+    </a>
+  </section>
+
+  <section class="card">
     <h2><span>🧭</span><span data-lang-block="ko" class="on">안내서에서 다루는 내용</span><span data-lang-block="en">What the guide covers</span><span data-lang-block="vi">Nội dung hướng dẫn</span></h2>
     <ul class="feat">
       <li><span class="ico">📱</span><div>
@@ -265,6 +297,7 @@
   <footer>
     <nav>
       <a href="https://kjykru-coder.github.io/incheon-worker-guide/">안내서 · Guide · Hướng dẫn</a>
+      <a href="https://kjykru-coder.github.io/salary-calc/">실수령액·퇴직금 계산기</a>
       <a href="/ads.txt">ads.txt</a>
     </nav>
     © 2026 Incheon Living &amp; Finance Guide · 무료 정보 제공 · Free information
