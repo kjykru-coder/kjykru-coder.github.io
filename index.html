@@ -144,11 +144,13 @@
   footer nav { margin-bottom: 6px; }
   footer nav a { margin: 0 7px; }
 
-  [data-lang-block] { display: none; }
-  [data-lang-block].on { display: block; }
-  .lang-inline { display: none; }
-  .lang-inline.on { display: inline; }
-  .hide { display: none !important; }
+  /* ---- trilingual switching (JS sets data-active-lang on <html>) ---- */
+  [data-lang-block] { display: none !important; }
+  html:not([data-active-lang]) [data-lang-block="ko"],
+  [data-active-lang="ko"] [data-lang-block="ko"],
+  [data-active-lang="en"] [data-lang-block="en"],
+  [data-active-lang="vi"] [data-lang-block="vi"] { display: revert !important; }
+  .hide, .hide * { display: none !important; }
 </style>
 </head>
 <body>
@@ -273,6 +275,7 @@
   function apply(lang) {
     if (!lang) lang = 'ko';
     document.documentElement.lang = lang;
+    document.documentElement.setAttribute('data-active-lang', lang);
     document.querySelectorAll('[data-lang-block]').forEach(function (el) {
       el.classList.toggle('on', el.getAttribute('data-lang-block') === lang);
     });
