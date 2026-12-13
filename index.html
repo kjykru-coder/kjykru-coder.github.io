@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0F4C81">
+<title>인천 외국인근로자 생활·금융 도우미 | Incheon Living &amp; Finance Guide | Hướng dẫn Sống &amp; Tài chính Incheon</title>
+<meta name="description" content="인천 외국인근로자를 위한 생활·금융 안내 허브. 입국 초기 정착·휴대폰 개통, 병원 접수 문장, 기숙사·임대차 계약 체크리스트, 급여명세서 항목 설명, 체류 만료일 알림까지 한곳에서. Trilingual guide in Korean, English, Vietnamese.">
+<meta name="keywords" content="인천 외국인근로자, 외국인 노동자 금융, Incheon foreign worker guide, 이주노동자 생활 안내, vay vốn Hàn Quốc, lao động nước ngoài Incheon">
+<link rel="canonical" href="https://kjykru-coder.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="인천 외국인근로자 생활·금융 도우미 | Incheon Living &amp; Finance Guide">
+<meta property="og:description" content="입국 정착, 휴대폰 개통, 병원 접수, 임대차 계약, 급여명세서, 체류 만료일까지 — 한국어·영어·베트남어 3개 언어 안내.">
+<meta property="og:url" content="https://kjykru-coder.github.io/">
+<meta name="robots" content="index, follow">
+
+<!-- =========================================================
+     Google AdSense
+     ========================================================= -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1708069000411955" crossorigin="anonymous"></script>
+
+<style>
+  :root {
+    --bg: #F4F7FB;
+    --surface: #FFFFFF;
+    --surface-2: #EEF3F9;
+    --text: #111827;
+    --text-muted: #5B667A;
+    --primary: #0F4C81;
+    --primary-soft: #E6F0FA;
+    --accent: #0D9488;
+    --accent-soft: #E6F7F5;
+    --border: #DCE4EE;
+    --shadow: 0 4px 14px rgba(15, 76, 129, 0.07);
+    --radius: 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0B1220;
+      --surface: #131D31;
+      --surface-2: #1B2840;
+      --text: #F1F5F9;
+      --text-muted: #94A3B8;
+      --primary: #3B82F6;
+      --primary-soft: #172554;
+      --accent: #14B8A6;
+      --accent-soft: #113533;
+      --border: #25344E;
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  .shell { max-width: 780px; margin: 0 auto; padding: 16px 16px calc(40px + env(safe-area-inset-bottom)); }
+
+  header.hero {
+    background: linear-gradient(135deg, #0F4C81 0%, #1565A8 58%, #0D9488 100%);
+    color: #fff;
+    border-radius: 22px;
+    padding: 26px 20px 22px;
+    box-shadow: var(--shadow);
+    margin-bottom: 16px;
+  }
+  .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 11px; font-weight: 700; letter-spacing: .2px;
+    background: rgba(255,255,255,0.18); padding: 4px 10px; border-radius: 999px;
+  }
+  .lang-pills { display: flex; gap: 4px; background: rgba(0,0,0,0.22); padding: 4px; border-radius: 999px; }
+  .lang-btn {
+    border: 0; background: transparent; color: rgba(255,255,255,0.85);
+    font-size: 12px; font-weight: 700; padding: 5px 11px; border-radius: 999px; cursor: pointer;
+    font-family: inherit;
+  }
+  .lang-btn.active { background: #fff; color: #0F4C81; }
+  header.hero h1 {
+    margin: 14px 0 8px; font-size: 26px; line-height: 1.3; font-weight: 800; letter-spacing: -0.4px;
+  }
+  header.hero p.lead {
+    margin: 0; font-size: 14px; color: rgba(255,255,255,0.92); max-width: 34em;
+  }
+  .hero-meta {
+    margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.22);
+    display: flex; gap: 8px; flex-wrap: wrap; font-size: 12px; color: rgba(255,255,255,0.9);
+  }
+  .hero-meta span { background: rgba(255,255,255,0.14); padding: 3px 10px; border-radius: 999px; }
+
+  .cta-card {
+    background: var(--surface); border: 1.5px solid var(--border);
+    border-radius: var(--radius); padding: 18px; margin-bottom: 14px; box-shadow: var(--shadow);
+    text-align: center;
+  }
+  .cta-card h2 { margin: 0 0 4px; font-size: 16px; font-weight: 800; }
+  .cta-card p { margin: 0 0 14px; font-size: 13px; color: var(--text-muted); }
+  a.cta-btn {
+    display: block; width: 100%;
+    background: linear-gradient(135deg, #0F4C81, #0D9488);
+    color: #fff; text-decoration: none;
+    font-size: 17px; font-weight: 800; letter-spacing: -0.2px;
+    padding: 17px 18px; border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(15,76,129,0.28);
+  }
+  a.cta-btn:active { transform: translateY(1px); }
+  a.cta-btn small { display: block; font-size: 11px; font-weight: 600; opacity: .82; margin-top: 3px; letter-spacing: 0; }
+  .cta-url { margin-top: 10px; font-size: 11px; color: var(--text-muted); font-family: ui-monospace, monospace; word-break: break-all; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 16px; margin-bottom: 12px; box-shadow: var(--shadow);
+  }
+  .card h2 { margin: 0 0 10px; font-size: 16px; font-weight: 800; display: flex; align-items: center; gap: 7px; }
+  .card p { margin: 0 0 10px; font-size: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+
+  ul.feat { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  ul.feat li {
+    display: flex; gap: 10px; align-items: flex-start;
+    background: var(--surface-2); border-radius: 12px; padding: 11px 12px;
+    font-size: 13.5px;
+  }
+  ul.feat li .ico { font-size: 19px; line-height: 1.2; flex: 0 0 auto; }
+  ul.feat li b { display: block; font-size: 13.5px; }
+  ul.feat li span.desc { color: var(--text-muted); font-size: 12.5px; }
+
+  .notice {
+    background: var(--accent-soft); border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 12px; padding: 12px 14px; font-size: 12.5px; color: var(--text-muted);
+  }
+  .notice b { color: var(--text); }
+
+  footer {
+    margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--text-muted); text-align: center; line-height: 1.8;
+  }
+  footer a { color: var(--primary); text-decoration: none; }
+  footer nav { margin-bottom: 6px; }
+  footer nav a { margin: 0 7px; }
+
+  [data-lang-block] { display: none; }
+  [data-lang-block].on { display: block; }
+  .lang-inline { display: none; }
+  .lang-inline.on { display: inline; }
+  .hide { display: none !important; }
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <header class="hero">
+    <div class="hero-top">
+      <span class="badge">🇰🇷 인천 · Incheon · Incheon</span>
+      <div class="lang-pills" role="group" aria-label="Language">
+        <button class="lang-btn active" data-lang="ko" type="button">한국어</button>
+        <button class="lang-btn" data-lang="en" type="button">English</button>
+        <button class="lang-btn" data-lang="vi" type="button">Tiếng Việt</button>
+      </div>
+    </div>
+
+    <div data-lang-block="ko" class="on">
+      <h1>인천 외국인근로자<br>생활·금융 도우미</h1>
+      <p class="lead">입국 직후 정착부터 월급·계약·병원·체류기간까지, 한국 생활에서 실제로 부딪히는 일을 한국어·영어·베트남어로 정리했습니다.</p>
+    </div>
+    <div data-lang-block="en">
+      <h1>Incheon Living<br>&amp; Finance Guide</h1>
+      <p class="lead">From your first weeks after arrival to payslips, housing contracts, hospital visits and visa deadlines — the practical things foreign workers in Incheon actually need, in Korean, English and Vietnamese.</p>
+    </div>
+    <div data-lang-block="vi">
+      <h1>Hướng dẫn Sống &amp; Tài chính<br>cho Lao động nước ngoài tại Incheon</h1>
+      <p class="lead">Từ những ngày đầu nhập cảnh đến bảng lương, hợp đồng nhà ở, khám bệnh và thời hạn visa — những việc thiết thực nhất cho lao động nước ngoài tại Incheon, bằng tiếng Hàn, tiếng Anh và tiếng Việt.</p>
+    </div>
+
+    <div class="hero-meta">
+      <span>3개 언어 · 3 languages · 3 ngôn ngữ</span>
+      <span>무료 · Free · Miễn phí</span>
+      <span>모바일 최적화 · Mobile-first</span>
+    </div>
+  </header>
+
+  <section class="cta-card">
+    <h2 data-lang-block="ko" class="on">지금 바로 안내서 열기</h2>
+    <h2 data-lang-block="en">Open the guide now</h2>
+    <h2 data-lang-block="vi">Mở hướng dẫn ngay</h2>
+    <p data-lang-block="ko" class="on">항목을 눌러 하나씩 확인하고, 체크한 내용은 기기에 저장됩니다.</p>
+    <p data-lang-block="en">Tap each item, and everything you check is saved on your device.</p>
+    <p data-lang-block="vi">Nhấn vào từng mục; những gì bạn đánh dấu được lưu trên thiết bị.</p>
+    <a class="cta-btn" href="https://kjykru-coder.github.io/incheon-worker-guide/">
+      <span data-lang-block="ko" class="on">📖 생활·금융 안내서 열기 →<small>입국 정착 · 휴대폰 · 병원 · 계약 · 급여</small></span>
+      <span data-lang-block="en">📖 Open the Living &amp; Finance Guide →<small>Arrival · Phone · Hospital · Contracts · Pay</small></span>
+      <span data-lang-block="vi">📖 Mở Hướng dẫn Sống &amp; Tài chính →<small>Nhập cảnh · Điện thoại · Bệnh viện · Hợp đồng · Lương</small></span>
+    </a>
+    <div class="cta-url">https://kjykru-coder.github.io/incheon-worker-guide/</div>
+  </section>
+
+  <section class="card">
+    <h2><span>🧭</span><span data-lang-block="ko" class="on">안내서에서 다루는 내용</span><span data-lang-block="en">What the guide covers</span><span data-lang-block="vi">Nội dung hướng dẫn</span></h2>
+    <ul class="feat">
+      <li><span class="ico">📱</span><div>
+        <b data-lang-block="ko" class="on">입국 초기 정착 &amp; 휴대폰 개통</b><b data-lang-block="en">First weeks &amp; mobile phone setup</b><b data-lang-block="vi">Ngày đầu nhập cảnh &amp; mở điện thoại</b>
+        <span class="desc on" data-lang-block="ko">외국인등록, 주소지 신고, 선불 유심·요금제 고르는 법</span>
+        <span class="desc" data-lang-block="en">Alien registration, address report, prepaid SIM and plan choices</span>
+        <span class="desc" data-lang-block="vi">Đăng ký người nước ngoài, khai báo địa chỉ, SIM trả trước và gói cước</span>
+      </div></li>
+      <li><span class="ico">🏥</span><div>
+        <b data-lang-block="ko" class="on">병원 접수 한국어 문장</b><b data-lang-block="en">Hospital phrases in Korean</b><b data-lang-block="vi">Mẫu câu khám bệnh bằng tiếng Hàn</b>
+        <span class="desc on" data-lang-block="ko">증상을 말하고 접수·진료·수납까지 필요한 문장을 그대로</span>
+        <span class="desc" data-lang-block="en">Say your symptoms and get through reception, consultation and payment</span>
+        <span class="desc" data-lang-block="vi">Nói triệu chứng và hoàn tất tiếp nhận, khám, thanh toán</span>
+      </div></li>
+      <li><span class="ico">🏠</span><div>
+        <b data-lang-block="ko" class="on">기숙사·임대차 계약 체크리스트</b><b data-lang-block="en">Dormitory &amp; lease checklist</b><b data-lang-block="vi">Danh mục kiểm tra ký túc xá &amp; hợp đồng thuê</b>
+        <span class="desc on" data-lang-block="ko">보증금·관리비·퇴거 조건에서 놓치기 쉬운 항목</span>
+        <span class="desc" data-lang-block="en">Deposit, maintenance fees and move-out terms people often miss</span>
+        <span class="desc" data-lang-block="vi">Tiền đặt cọc, phí quản lý và điều kiện trả nhà dễ bị bỏ sót</span>
+      </div></li>
+      <li><span class="ico">💳</span><div>
+        <b data-lang-block="ko" class="on">급여명세서 항목 모국어 설명</b><b data-lang-block="en">Payslip items explained</b><b data-lang-block="vi">Giải thích các mục trong bảng lương</b>
+        <span class="desc on" data-lang-block="ko">기본급·연장수당·4대보험·세금이 어떻게 계산되는지</span>
+        <span class="desc" data-lang-block="en">How base pay, overtime, the four insurances and tax are calculated</span>
+        <span class="desc" data-lang-block="vi">Cách tính lương cơ bản, làm thêm, 4 loại bảo hiểm và thuế</span>
+      </div></li>
+      <li><span class="ico">✅</span><div>
+        <b data-lang-block="ko" class="on">할 일 &amp; 체류 만료일 관리</b><b data-lang-block="en">To-dos &amp; visa expiry tracking</b><b data-lang-block="vi">Việc cần làm &amp; hạn visa</b>
+        <span class="desc on" data-lang-block="ko">체크리스트 진행률과 체류 만료일을 한 화면에서</span>
+        <span class="desc" data-lang-block="en">Checklist progress and your stay expiry on one screen</span>
+        <span class="desc" data-lang-block="vi">Tiến độ danh mục và hạn lưu trú trên một màn hình</span>
+      </div></li>
+      <li><span class="ico">🆘</span><div>
+        <b data-lang-block="ko" class="on">긴급·공식 상담 연결</b><b data-lang-block="en">Emergency &amp; official contacts</b><b data-lang-block="vi">Liên hệ khẩn cấp &amp; cơ quan chính thức</b>
+        <span class="desc on" data-lang-block="ko">1345 외국인종합안내센터 등 바로 걸 수 있는 번호</span>
+        <span class="desc" data-lang-block="en">Direct numbers such as the 1345 Foreigner Support Center</span>
+        <span class="desc" data-lang-block="vi">Số gọi trực tiếp như Trung tâm hỗ trợ người nước ngoài 1345</span>
+      </div></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span>💡</span><span data-lang-block="ko" class="on">이 안내서에 대하여</span><span data-lang-block="en">About this guide</span><span data-lang-block="vi">Về hướng dẫn này</span></h2>
+    <p data-lang-block="ko" class="on">인천 공항권역에서 일하는 외국인근로자와 그 가족이 은행·병원·집·월급 문제를 스스로 해결할 수 있도록 만든 무료 안내 페이지입니다. 모든 내용은 한국어로 먼저 쓰고 영어와 베트남어로 함께 제공하며, 현장에서 바로 쓸 수 있는 문장과 체크리스트 형태로 정리했습니다.</p>
+    <p data-lang-block="en">A free guide page made so that foreign workers and their families in the Incheon airport area can handle bank, hospital, housing and wage matters on their own. Every section is written first in Korean and offered together in English and Vietnamese, laid out as sentences and checklists you can use on the spot.</p>
+    <p data-lang-block="vi">Trang hướng dẫn miễn phí giúp lao động nước ngoài và gia đình làm việc quanh khu vực sân bay Incheon tự giải quyết các việc về ngân hàng, bệnh viện, nhà ở và tiền lương. Nội dung được viết bằng tiếng Hàn trước, kèm tiếng Anh và tiếng Việt, dưới dạng câu nói và danh mục kiểm tra dùng được ngay.</p>
+    <p data-lang-block="ko" class="on">안내 내용은 일반적인 정보이며 법률·세무 자문이 아닙니다. 계약이나 체류 관련 결정은 반드시 공식 기관(1345 외국인종합안내센터, 출입국·외국인청, 고용노동부)에 확인하세요.</p>
+    <p data-lang-block="en">The content is general information, not legal or tax advice. For contract or visa decisions, always confirm with the official bodies (1345 Foreigner Support Center, Immigration Office, Ministry of Employment and Labor).</p>
+    <p data-lang-block="vi">Nội dung chỉ mang tính thông tin chung, không phải tư vấn pháp lý hay thuế. Với hợp đồng hoặc visa, hãy xác nhận với cơ quan chính thức (1345, Sở Xuất nhập cảnh, Bộ Lao động).</p>
+  </section>
+
+  <div class="notice">
+    <b data-lang-block="ko" class="on">바로가기</b><b data-lang-block="en">Quick link</b><b data-lang-block="vi">Liên kết nhanh</b> —
+    <span data-lang-block="ko" class="on">안내서 전체는 </span><span data-lang-block="en">The full guide: </span><span data-lang-block="vi">Toàn bộ hướng dẫn: </span>
+    <a href="https://kjykru-coder.github.io/incheon-worker-guide/" style="color:var(--primary);font-weight:700;word-break:break-all;">kjykru-coder.github.io/incheon-worker-guide/</a>
+  </div>
+
+  <footer>
+    <nav>
+      <a href="https://kjykru-coder.github.io/incheon-worker-guide/">안내서 · Guide · Hướng dẫn</a>
+      <a href="/ads.txt">ads.txt</a>
+    </nav>
+    © 2026 Incheon Living &amp; Finance Guide · 무료 정보 제공 · Free information
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  var LANG_KEY = 'root-lang';
+  function apply(lang) {
+    if (!lang) lang = 'ko';
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-lang-block]').forEach(function (el) {
+      el.classList.toggle('on', el.getAttribute('data-lang-block') === lang);
+    });
+    document.querySelectorAll('.lang-btn').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-lang') === lang);
+    });
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+  }
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem(LANG_KEY); } catch (e) {}
+  if (!saved) {
+    var n = (navigator.language || 'ko').toLowerCase();
+    if (n.indexOf('vi') === 0) saved = 'vi';
+    else if (n.indexOf('ko') === 0) saved = 'ko';
+    else saved = 'en';
+  }
+  apply(saved);
+})();
+</script>
+</body>
+</html>
