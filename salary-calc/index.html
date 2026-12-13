@@ -835,6 +835,7 @@
     $("mode-annual").setAttribute("aria-pressed", mode === "annual" ? "true" : "false");
     $("mode-monthly").setAttribute("aria-pressed", mode === "monthly" ? "true" : "false");
     $("pay-label").textContent = mode === "annual" ? "세전 연봉" : "세전 월급";
+    $("pay-input").placeholder = mode === "annual" ? "예: 40,000,000" : "예: 3,500,000";
     $("pay-note").textContent = mode === "annual"
       ? "세전 금액(수당 포함)을 입력하세요. 연봉은 12개월로 나눠 월 급여로 계산합니다."
       : "세전 월 급여(수당 포함)를 입력하세요. 월 실수령액과 연간 예상액을 함께 계산합니다.";
